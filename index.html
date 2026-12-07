@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSUN Campus Map Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="campus">California State University, Northridge</p>
+      <h1>Campus Map Quiz</h1>
+      <p>Double-click the map where you think each campus location is.</p>
+    </header>
+    <div class="layout">
+      <section class="panel" aria-label="Quiz">
+        <p id="progress">Round 1 of 5</p>
+        <h2 id="prompt" tabindex="-1">Loading map…</h2>
+        <p id="feedback" role="status"></p>
+        <p id="score">Score: 0 / 5</p>
+        <p id="best">Best score: —</p>
+        <button id="next" type="button" hidden>Next location</button>
+        <button id="restart" type="button" hidden>Play again</button>
+      </section>
+      <div id="map" role="region" aria-label="Google street map of CSUN"></div>
+    </div>
+  </main>
+</body>
+</html>
