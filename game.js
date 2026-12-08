@@ -158,9 +158,15 @@ window.initMap = function () {
     // Turn off Google Maps gestures, including the default double-click zoom.
     gestureHandling: "none",
     keyboardShortcuts: false,
+    //
+    //
+    // Turn off Google Maps UI elements, including the default zoom control.
     disableDefaultUI: true,
     zoomControl: false,
     clickableIcons: false,
+    //
+    //
+    // Turn off Google Maps labels and points of interest.
     styles: [
       { elementType: "labels", stylers: [{ visibility: "off" }] },
       { featureType: "poi", stylers: [{ visibility: "off" }] },
