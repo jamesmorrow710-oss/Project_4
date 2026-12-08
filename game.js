@@ -183,6 +183,8 @@ window.initMap = function () {
     }));
   }
   map.fitBounds(campus, 12);
+  //
+  //
   // Google Maps still fires dblclick with the latitude and longitude of the guess.
   // gradeGuess uses those coordinates to score the current round.
   map.addListener("dblclick", gradeGuess);
